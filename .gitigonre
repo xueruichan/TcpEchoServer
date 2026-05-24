@@ -1,0 +1,7 @@
+build/
+bin/
+*.log
+*.txt
+server_log.txt
+.vscode/
+.DS_Store
